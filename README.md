@@ -9,4 +9,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0001-two-sum/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/kayaldaffy90-hub/DSA_/tree/main/2413-smallest-even-multiple/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/kayaldaffy90-hub/DSA_/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
