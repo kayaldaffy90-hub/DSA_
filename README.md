@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0001-two-sum/) | Easy |
+| [0066-plus-one](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0066-plus-one/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -13,6 +14,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0069-sqrtx/) | Easy |
 | [0231-power-of-two](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0231-power-of-two/) | Easy |
 | [0412-fizz-buzz](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0412-fizz-buzz/) | Easy |
