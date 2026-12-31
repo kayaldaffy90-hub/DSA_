@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0001-two-sum/) | Easy |
 | [0066-plus-one](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0066-plus-one/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/kayaldaffy90-hub/DSA_/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,4 +53,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/kayaldaffy90-hub/DSA_/tree/main/0069-sqrtx/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/kayaldaffy90-hub/DSA_/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
